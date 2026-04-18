@@ -1,0 +1,39 @@
+pde:
+  N: 64
+  D: 0.01
+  v: [0.05, 0.02]
+  lam: 0.01
+  sigma_s: 0.05
+
+sensing:
+  T: 30
+  obs_noise: 0.01
+  step_size: 0.05
+
+data:
+  n_train: 10000
+  n_val: 2000
+  n_test: 2000
+  data_dir: data
+
+enkf:
+  N_ensemble: 500
+  N_dev: 100
+
+model:
+  dim_z: 32
+  hidden_dim: 128
+  source_timesteps: [9, 19, 29]
+
+training:
+  n_epochs: 30
+  batch_size: 64
+  lr: 3.0e-4
+  beta: 0.1
+  gamma: 1.0
+  checkpoint_dir: checkpoints
+  log_path: results/training_log.json
+
+evaluation:
+  timesteps: [4, 9, 19, 29]
+  figures_dir: results/figures
