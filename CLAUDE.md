@@ -115,6 +115,12 @@ easier to pass without solving the underlying problem.
 
 ---
 
+## Context tracking 
+
+When writing to CONTEXT.md, for every decision ask: "What would a reader expect here, and does the outcome match that expectation? If not, explain the gap." A result that falls outside a published range, a restriction applied to some components but not others, or a fix that required more than one mechanism — all of these carry an implicit surprise that must be named and explained. Documenting only the proximate cause ("overflow") without the positive case ("and here is why the other component genuinely does not need it") is incomplete.
+
+---
+
 ## Progress tracking
 After every phase boundary and every CHECKPOINT, update 
 PROGRESS.md with:
